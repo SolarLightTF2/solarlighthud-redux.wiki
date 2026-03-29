@@ -1,0 +1,1 @@
+This can be achieved by opening the chat_english.txt file (found in the resource folder) and then following the instructions at the top of the file. I recommend using Notepad++ because it shows you the line numbers.
